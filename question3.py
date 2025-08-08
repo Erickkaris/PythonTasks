@@ -3,6 +3,6 @@ class Student:
         self.name = name
         self.student_id = student_id
         self.grades = grades
-    def add_grade(self, grade):
-        subject = grade['subject']
-        marks = grade['marks']
+    def add_grade(self,subject,marks):
+
+
